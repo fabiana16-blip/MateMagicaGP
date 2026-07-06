@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "446141456153",
+    "firebase_url": "https://matemagicagp-default-rtdb.firebaseio.com",
+    "project_id": "matemagicagp",
+    "storage_bucket": "matemagicagp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446141456153:android:d1db460275d796fa70af88",
+        "android_client_info": {
+          "package_name": "com.lrpd.matemagicagp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc7bNxpbr3DPrtcTfvlRuWTj-EfyMbqKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
